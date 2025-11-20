@@ -13,9 +13,9 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "Mission Control - AI-Assisted Software Development",
+  title: "To-Do List - Task Management",
   description:
-    "The first task management system built for coding agents and human developers. Track tasks, attempts, and progress across human and AI team members.",
+    "A simple and elegant to-do list app to help you stay organized and track your tasks.",
 };
 
 export default function RootLayout({
