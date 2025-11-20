@@ -1,6 +1,7 @@
 "use client";
 
 import { useState } from "react";
+import WorldClock from "@/components/WorldClock";
 
 interface Todo {
   id: string;
@@ -45,6 +46,7 @@ export default function Home() {
 
   return (
     <div className="flex min-h-screen flex-col bg-gradient-to-b from-zinc-50 to-zinc-100 dark:from-zinc-900 dark:to-black">
+      <WorldClock />
       <main className="flex w-full flex-col items-center gap-8 px-6 py-12 sm:px-8">
         <div className="w-full max-w-2xl">
           <h1 className="text-4xl font-bold text-zinc-900 dark:text-zinc-50 sm:text-5xl">
